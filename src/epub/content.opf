@@ -33,9 +33,9 @@
 		<meta property="dcterms:alternative" refines="#title">Anecdota</meta>
 		<meta property="dcterms:alternative" refines="#title">Anecdotes</meta>
 		<dc:subject id="subject-1">Byzantine Empire--History--Justinian I, 527-565</dc:subject>
-		<dc:subject id="subject-2">Justinian I, Emperor of the East, 483?-565</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85018487</meta>
+		<dc:subject id="subject-2">Justinian I, Emperor of the East, 483?-565</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
 		<meta property="schema:genre">Nonfiction</meta>
